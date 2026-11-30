@@ -11,17 +11,120 @@ each device in the network is assigned with an unique address - IP address
 
 <p align="center">
   <img src="Images/9.png" alt="9" width = 500>
+</p>
 
 all the device have the NIC - network interface card, each card has its own unique ID - MAC address
-</p>
 
 # Topology
 
+- Network topology mentions the structural layout in which the devices/nodes are connected in the network
+
+why this matters?
+- Determines data flow paths
+- affects performance and scalability
+- determines cost
+
+so each topology has its own pros and cons
+
 ## bus topology
+
+<p align="center">
+  <img src="Images/10.png" alt="10" width = 500>
+</p>
+
+The wire between the terminator is called as back bone cable, we have cables aclled drop lines connected to the nodes
+
+How data is sent? 
+- each device created frame
+- frame = src + dest + data + err check
+- The frame is sent via teh back bone
+- each device will notice and ignore the message if not intended
+- if matched the transaction occures with data read / write
+
+Pros:
+- Less cable requirement
+- simple to understand and setup
+- failure of connection to a node will not affect other nodes comm
+
+cons:
+- fault diagnosis is difficult
+- if backbone collapeses the n/w collapses
+
+## Ring topology
+
+Every noded connected to two another nodes, data flows in clock wise and in one direction
+
+<p align="center">
+  <img src="Images/14.png" alt="14" width = 500>
+</p>
+
+pros:
+- easy to install
+- less chance of collition
+
+cons:
+- single node failure can disrupt the entire network
 
 ## Mesh topology
 
+<p align="center">
+  <img src="Images/16.png" alt="16" width = 500>
+</p>
+
+- popular topology
+- every node is connected to every other node , dedicated link to nodes
+
+pros:
+- improved security
+- failure of link will not affect the comm to other nodes
+
+Cons:
+- high maintainence cost of installation
+
 ## star topology
+
+<p align="center">
+  <img src="Images/15.png" alt="15" width = 500>
+</p>
+
+- any communication goes via central controller
+
+Pros:
+- easy to manage, new node can be added to controller easily
+
+Cons:
+- if maion controller fails, the network fails
+
+## Tree topology
+
+<p align="center">
+  <img src="Images/17.png" alt="17" width = 500>
+</p>
+
+parent child decides where the node is located and choose the path
+
+pros:
+- Scalable, node is added to parent
+- Failure doesn't affect other nodes
+
+Cons:
+- Creation and management is difficult
+- if root node fails the n/w collapses
+
+## Hybrid topology
+
+<p align="center">
+  <img src="Images/18.png" alt="18" width = 500>
+</p>
+
+network formed by multiple topolgies
+
+pros:
+- adaptable
+
+Cons:
+- maintenace is high
+
 
 # Switches
 
